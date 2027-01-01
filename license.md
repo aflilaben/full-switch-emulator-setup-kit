@@ -157,4 +157,4 @@ Most "game does not boot" reports are one of those two.
 
 ---
 
-*Switch Emulator · Updated 2026-12-31 · Shared under the MIT License*
+*Switch Emulator · Updated 2027-01-01 · Shared under the MIT License*
